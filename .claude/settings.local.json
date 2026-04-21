@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(py --version)",
+      "Bash(pip install *)",
+      "Bash(python -c \"from cryptography.hazmat.primitives.ciphers import Cipher; print\\('ok'\\)\")",
+      "Bash(python bob.py)",
+      "Bash(python kdc.py)",
+      "Bash(python alice.py)",
+      "Bash(python -u bob.py)",
+      "Bash(python -u kdc.py)",
+      "Bash(python -u alice.py)",
+      "Bash(python -u alice_tamper.py)",
+      "Bash(npm list *)",
+      "Bash(npm install *)",
+      "Bash(npm root *)",
+      "Bash(xargs -I{} python -c \"from PIL import Image; im=Image.open\\(r'C:/Users/melih/Desktop/study/ITU BLG Ders Dosyaları/Blg 8.dönem/Blg478E Network Security/BLG478E-HW/report/screenshots/{}'\\); print\\('{}', im.size\\)\")"
+    ]
+  }
+}
